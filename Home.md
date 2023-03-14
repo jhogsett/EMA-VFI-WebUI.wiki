@@ -1,4 +1,4 @@
-### 🎥VFIformer-WebUI 
+### 🎬 EMA-VFI-WebUI
 #### Advanced AI-Based Movie Restoration
 
 | Features | &nbsp; |
@@ -17,9 +17,9 @@
 
 | Getting Started |
 |:-|
-| ℹ️[[Installing VFIformer-WebUI]] |
+| ℹ️[[Installing EMA-VFI-WebUI]] |
 | ℹ️[[Installing Real-ESRGAN Add-On]] |
-| ℹ️[[Starting VFIformer WebUI]] |
+| ℹ️[[Starting EMA-VFI WebUI]] |
 | ℹ️[[Command Line Tools]] |
 | ℹ️[[App Configuration]] |
 | ❓[[FAQ]] |

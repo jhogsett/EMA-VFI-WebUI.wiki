@@ -4,8 +4,8 @@
 
 * Reloads the Gradio web HTTP server
 * Rebuilds the UI components
-* Loads the VFIformer WebUI main page
+* Loads the EMA-VFI WebUI main page
 
 ## Important
 
-* The VFIformer interpolation engine is not reloaded
+* The EMA-VFI interpolation engine is not reloaded

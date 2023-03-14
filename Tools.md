@@ -10,5 +10,5 @@
 | **🔢 [[Resequence Files]]** | For Import into Video Editing Software |
 | **🎞️ [[Change FPS]]** | Convert any FPS to any FPS |
 | **🌎 [[Resources]]** | Relevant Online Links |
-| **⚙️ [[Options]]** | Restart _VFIformer WebUI_ |
+| **⚙️ [[Options]]** | Restart _EMA-VFI WebUI_ |
 | **📜 [[Log Viewer]]** | View Details of Interpolation Operations |

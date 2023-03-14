@@ -10,7 +10,7 @@
 Real-ESRGAN must be installed locally to use
 1. See the _Resources_ tab or go to [Real ESRGAN Github](https://github.com/xinntao/Real-ESRGAN) to access Real-ESRGAN repository
 1. Clone their repo to its own directory and follow their instructions for local setup
-1. Copy the `realesrgan` directory to your `VFIformer-WebUI` directory
+1. Copy the `realesrgan` directory to your `EMA-VFI-WebUI` directory
 * The _Real-ESRGAN 4x+_ model (65MB) will automatically download on first use
 
 ## How It Works

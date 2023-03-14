@@ -2,11 +2,8 @@
 
 ### Notable settings
 
-- model (parameter passed to VFIformer)
-  - path to the VFIformer downloaded model
-- gpu_ids (parameter passed to VFIformer)
-  - should be "0" to use the local GPU and "-1" for CPU
-  - I tried and was unable to run VFIformer without the GPU
+- model (parameter passed to EMA-VFI)
+  - name of the the EMA-VFI downloaded model
 - auto_launch_browser
   - True to open the app in a browser tab
 - server_port
@@ -34,7 +31,7 @@ directories:
   output_fps_change: "output/fps_change"
   output_upscaling: "output/upscaling"
   output_gif_to_mp4: "output/gif_to_mp4"
-model: "pretrained_models/pretrained_VFIformer/net_220.pth"
+model: "ours"
 gpu_ids: "0"
 auto_launch_browser: True
 server_port: 7862

@@ -16,8 +16,8 @@
 Two third-party packages are required to use this feature:
 * FFmpeg for file conversion [free download](https://ffmpeg.org/download.html)
     - `ffmpeg.exe` and `ffprobe.exe` must be available on the system path
-* Real-ESRGAN for frame restoration/upscaling [see wiki page](https://github.com/jhogsett/VFIformer-WebUI/wiki/Installing-Real-ESRGAN-Add-On)
-    - The `realesrgan` directory must be copied to the `VFIformer-WebUI` directory
+* Real-ESRGAN for frame restoration/upscaling [see wiki page](https://github.com/jhogsett/EMA-VFI-WebUI/wiki/Installing-Real-ESRGAN-Add-On)
+    - The `realesrgan` directory must be copied to the `EMA-VFI-WebUI` directory
 
 ## How it works
 
@@ -34,7 +34,7 @@ Two third-party packages are required to use this feature:
     - _Rate, then Size_ is faster overall, and requires less VRAM
         - Smaller images are faster to interpolate
     - _Size, then Rate_ is slower, but may produce higher quality
-        - VFIformer may work better with original content at its native rate
+        - EMA-VFI may work better with original content at its native rate
 1. Set _MP4 File_ to a path and filename on this server for the converted MP4 file
     - Leave blank to use a default .mp4 filename in the same location
     - It will use the original name an include conversion details

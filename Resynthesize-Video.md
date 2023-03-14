@@ -31,7 +31,7 @@
 ## Why this works
 - A video may have a single damaged frame between two clean ones
 - Examples: a bad splice, a video glitch, a double-exposed frame due to frame rate mismatch, etc.
-- VFIformer excels at detecting motion in all parts of a scene, and will very accurately create a new clean replacement frame
+- EMA-VFI excels at detecting motion in all parts of a scene, and will very accurately create a new clean replacement frame
 
 ## Sometimes it doesn't work
 - Replacement frames cannot be resynthesized without two CLEAN adjacent original frames
