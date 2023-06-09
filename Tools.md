@@ -7,6 +7,7 @@
 | **⚗️ [[PNG Sequence to MP4]]** | Convert a PNG Sequence to a MP4 Video |
 | **⚗️ [[GIF to PNG Sequence]]** | Convert a GIF to a PNG Sequence |
 | **⚗️ [[PNG Sequence to GIF]]** | Convert a PNG Sequence to a GIF |
+| **⚗️ [[Deduplicate Frames]]** | Detect and remove duplicate PNG frames |
 | **🔢 [[Resequence Files]]** | For Import into Video Editing Software |
 | **🎞️ [[Change FPS]]** | Convert any FPS to any FPS |
 | **🌎 [[Resources]]** | Relevant Online Links |
