@@ -1,7 +1,5 @@
 ![Screenshot 2023-06-09 104202](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/355d2c90-ed43-4240-a79a-9f059791e8ad)
 
-**Deduplicate Frames** - Use FFmpeg to detect and remove duplicate PNG frame files
-
 ## How It Works
 1. Set _Input PNG Files Path_ to a path on this server for the PNG files being deduplicated
 1. Set _Output PNG Files Path_ to a path on this server to stored the deduplicated PNG files
@@ -18,10 +16,10 @@
 - The FFmpeg _mpdecimate_ video filter is used to detect and remove duplicates
     - The _hi_ and _lo_ mpdecimate parameters are set to the specified theshold
     - the _frac_ mpdecimate parameter is set to `1`
-- Example: a 30 FPS video with 24 FPS real frames (20% duplicated frames)
-    - With _Threshold_ set to the minimum `0`, 1 frame was removed
-    - When set to maximum `25000`, all frames except 1 were removed
-    - When set to the default `2500`, 20% of the frames were removed
+- Example: a short 30 FPS MPG video from TiVo with 24 FPS real frames (20% duplicated frames)
+    - With _Detection Threshold_ set to the minimum `0`, 1 frame was removed
+    - When set to the maximum `25000`, all frames except 1 were removed
+    - When set to the default `2500`, _about_ 20% of the frames were removed
 
 ## Important
 - `ffmpeg.exe` must be available on the system path
