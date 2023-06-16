@@ -1,4 +1,4 @@
-![Screenshot 2023-06-15 205706](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/da9d938d-2f85-4e42-a766-0c16c67b8adc)
+![Screenshot 2023-06-15 205706](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/1e041354-c070-4bcd-9769-d6229cd9667b)
 
 ## Uses
 - Increase or decrease the size of video frames
