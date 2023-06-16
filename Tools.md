@@ -1,5 +1,6 @@
 
-![Screenshot 2023-03-06 162334](https://user-images.githubusercontent.com/825994/223294876-bce84179-3dc8-4a4f-93bc-c17478027363.PNG)
+![Screenshot 2023-06-15 211956](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/fd3a8e4c-b5db-41bd-a598-3006ec67151c)
+
 
 | Tools | &nbsp; |
 |:-|:-|
