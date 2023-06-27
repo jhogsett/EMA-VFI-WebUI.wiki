@@ -5,6 +5,6 @@
 https://www.youtube.com/shorts/s07ZEUyEV_U (YouTube)
 
 #### What To See
-* TOP - Duplicate frames cause jerky slow motion when using _Video Inflation_ 
+* TOP - Duplicate frames cause jerky slow motion when using [[Video Inflation]] 
 * BOTTOM - [[Auto-Fill Duplicate Frames]] feature replaced duplicates with interpolated frames
 
