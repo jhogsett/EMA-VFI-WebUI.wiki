@@ -17,5 +17,5 @@ https://youtu.be/NCcqGcVEYnA (YouTube)
 * [[Resize Frames]] feature used to expand native content width for 16:9 AR 
 * [[Deduplicate Frames]] feature used to replace duplicates with interpolated frames
 * [[Video Inflation]] feature used to inflate content from 30 FPS to 60 FPS
-* [[Upscale Frames]] feature used to double increase frame size 1440x960  
+* [[Upscale Frames]] feature used to double frame size to 1440x960  
 * [[PNG Sequence to MP4]] feature used to create .MP4 file for upload to YouTube
