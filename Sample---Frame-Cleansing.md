@@ -1,4 +1,4 @@
-## Over-the-air content upscaled from 480i to 960p
+## Frame Cleansing and Image Stabilization through Video Frame Interpolation
 
 <a href="https://www.youtube.com/shorts/lKtY2CHqA98"><img src="https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/6d2c8b95-187f-46c1-bbe9-b2fd1ded9c33" width="225"></a>
 
