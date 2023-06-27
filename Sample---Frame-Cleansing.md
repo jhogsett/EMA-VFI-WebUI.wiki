@@ -7,11 +7,8 @@
 https://www.youtube.com/shorts/lKtY2CHqA98 (YouTube)
 
 ## What To See
-* TOP - Original image has lots of dust from years of mishandling and reduplication, along with a very shaky picture from the duplication process
-* BOTTOM - Cleansed image is much cleaner and image-stabilized after using [[Resynthesize Video]]
-
-Top Image: Original Frames
-Bottom Image: Resynthesized Frames
+* TOP - Original Frames have lots of dust from years of mishandling and a very shaky picture from the duplication process
+* BOTTOM - Cleansed Frames are much cleaner and image-stabilized after using [[Resynthesize Video]]
 
 _Resynthesis_ is the process of creating all new frames from a video by using _Video Frame Interpolation_ to reconstruct them from adjacent images. For example, given three frames, to create frame #2, the content of frames #1 and #3 are fed to the VFI engine, which creates a _likely_ middle frame. Then the same process is repeated for all frames.
 
