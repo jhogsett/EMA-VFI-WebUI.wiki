@@ -14,6 +14,7 @@
 | 🔢[[Resequence Files]] | Renumber for Import into Video Editing Software |
 | 🎞️[[Change FPS]] | Convert any FPS to any other FPS |
 | 📈[[Upscale Frames]] | Use Real-ESRGAN to Enlarge and Denoise Frames |
+| ✂️[[Deduplicate Frames]] | Duplicate frame detection and repair |
 
 | Getting Started |
 |:-|
