@@ -1,6 +1,8 @@
 ### 🎬 EMA-VFI-WebUI
 #### Advanced AI-Based Movie Restoration
 
+_**💥 See samples in the**_ [[Samples Showcase]]
+
 | Features | &nbsp; |
 |:-|:-|
 | ➗[[Frame Interpolation]] | Restore Missing Frames, Reveal Hidden Motion |
