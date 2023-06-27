@@ -1,7 +1,7 @@
-| Samples Showcase | &nbsp; |
-|:-|:-|
-| ![image](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/8602f6a2-2bba-4acf-a7a8-c12c13d15b7b) | [[Upscaled Broadcast Content]] |
+## Samples Showcase 
 
+[[Upscaled Broadcast Content]] June 22 2023
 
+<a href="https://youtu.be/NCcqGcVEYnA"><img src="https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/c3262d57-1e30-4609-8000-3d861cd1fd83" width="450"></a>
 
 
