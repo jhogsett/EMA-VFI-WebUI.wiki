@@ -11,7 +11,7 @@
 | **🧽 [[Clean PNG Files]]** | Remove unnecessary interfering data |
 | **🤏 [[Resize Frames]]** | Reduce Enlarge and Crop frames | 
 | **🔢 [[Resequence Files]]** | For Import into Video Editing Software |
-| **🖖 [[Split-&-Merge-Frames]]** | Manage large framesets to process in groups | 
+| **🖖 [[Split Merge Frames]]** | Manage large framesets to process in groups | 
 | **🎞️ [[Change FPS]]** | Convert any FPS to any FPS |
 | **📈 [[Upscale Frames]]** | Use Real-ESRGAN to Upscale & Clean frames |
 | **📊 [[Video Details]]** | Show internal details for a media file |
