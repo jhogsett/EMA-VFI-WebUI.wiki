@@ -1,0 +1,13 @@
+### Upscaled Broadcast Content
+
+**_Over-the-air content upscaled from 480i to 960p_**
+
+https://youtu.be/NCcqGcVEYnA (YouTube)
+
+#### Workflow
+* [[MP4 to PNG Sequence]] feature used to convert video to PNG frames
+* [[Video Details]] feature used to determine frame size and aspect ratio correction
+* [[Resize Frames]] feature used to expand native content width for 16:9 AR 
+* [[Video Inflation]] feature used to inflate content from 30 FPS to 60 FPS
+* [[Upscale Frames]] feature used to double increase frame size 1440x960  
+* [[PNG Sequence to MP4]] feature used to create .MP4 file for upload to YouTube
