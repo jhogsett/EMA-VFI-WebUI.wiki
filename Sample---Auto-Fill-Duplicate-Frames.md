@@ -1,4 +1,4 @@
-## Over-the-air content upscaled from 480i to 960p
+## Auto-Filled Duplicate Frames
 
 <a href="https://www.youtube.com/shorts/s07ZEUyEV_U"><img src="https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/725786bf-3817-46df-9c3b-bf74e10d3b19" width="225"></a>
 
