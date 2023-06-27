@@ -1,5 +1,7 @@
 ### Upscaled Broadcast Content
 
+![image](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/fda950c5-b9f6-418d-983c-4fe6698965ff)
+
 **_Over-the-air content upscaled from 480i to 960p_**
 
 https://youtu.be/NCcqGcVEYnA (YouTube)
