@@ -1,4 +1,3 @@
-## Samples Showcase 
 
 22 June 2023 - [[Sample - Upscaled Broadcast Content]] 
 
