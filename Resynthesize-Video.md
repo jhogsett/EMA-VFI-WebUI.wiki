@@ -1,6 +1,6 @@
 **Resynthesize Video** - Use _Frame Interpolation_ to synthesize replacement frames for an entire movie
 
-![resynthesize-video](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/fb38310a-cda3-4122-93ec-8f2c16dd3772)
+![resynthesize-video](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/886d716b-83f6-4e78-954e-160ebb98b8ad)
 
 ## Uses
 
@@ -19,7 +19,7 @@
 
 ## Progress can be checked in the console
 
-![resynthesize-video-bar](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/5c44b6dd-d85e-4e85-9d1f-e0b53c4a0c81)
+![resynthesiz-video-bar](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/7aa41cdb-7eb1-42f6-8300-878e26594009)
 
 ## How To Use Replacement Frames
 1. Replacement frames can be used with _Video Blender_ to restore a movie
