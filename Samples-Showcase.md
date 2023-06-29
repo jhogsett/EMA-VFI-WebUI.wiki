@@ -23,6 +23,6 @@ Frame Cleansing and Image Stabilization through Video Frame Interpolation
 
 ***
 
-8 February 2023 - [[Sample -- Video Inflation]]
+8 February 2023 - [[Sample - Video Inflation]]
 
 <a href="https://github.com/jhogsett/EMA-VFI-WebUI/wiki/Sample----Video-Inflation"><img src="https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/c2111724-f906-4e1f-aca3-98ad2f788d5f" width="450"></a>
