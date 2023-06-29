@@ -2,6 +2,8 @@
 
 ![resynthesize-video](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/886d716b-83f6-4e78-954e-160ebb98b8ad)
 
+**_See:_** [[Sample - Frame Cleansing]]
+
 ## Uses
 
 - Create a set of replacement frames for use in movie restoration
