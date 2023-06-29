@@ -1,11 +1,10 @@
+**Frame Interpolation** - Use AI to create one or more evenly-spaced _between frames_
 
 ![frame-interpolation](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/2370458c-6414-421f-8aa2-33a0db84c2cf)
 
 | ![example](https://user-images.githubusercontent.com/825994/217553208-8b482d9a-4567-4af4-918d-a5938f709215.gif) |
 |:--:|
 | Example - Interpolated Frames |
-
-**Frame Interpolation** - Use AI to create one or more evenly-spaced _between frames_
 
 ## Uses
 
