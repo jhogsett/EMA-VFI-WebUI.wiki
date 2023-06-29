@@ -21,4 +21,8 @@ Frame Cleansing and Image Stabilization through Video Frame Interpolation
 
 <a href="https://github.com/jhogsett/EMA-VFI-WebUI/wiki/Sample---Frame-Cleansing"><img src="https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/6d2c8b95-187f-46c1-bbe9-b2fd1ded9c33" width="225"></a>
 
-[[Sample -- Video Inflation]]
+***
+
+8 February 2023 - [[Sample -- Video Inflation]]
+
+<a href="https://github.com/jhogsett/EMA-VFI-WebUI/wiki/Sample----Video-Inflation"><img src="https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/c2111724-f906-4e1f-aca3-98ad2f788d5f" width="450"></a>
