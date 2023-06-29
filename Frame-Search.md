@@ -1,7 +1,6 @@
-
-![Screenshot 2023-03-06 170846](https://user-images.githubusercontent.com/825994/223293066-ab2227b0-4c09-4fb6-b9b5-0c2ecffd51ca.png)
-
 **Frame Search** - Use AI to interpolate _between_ frames at precise times
+
+![frame-search](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/328c80b2-7bfa-4c3e-8f8b-acd1442f1045)
 
 ## Uses
 * Create a _between frame_ at a precise time between two frames
