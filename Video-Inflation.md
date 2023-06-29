@@ -1,9 +1,11 @@
 
 ![Screenshot 2023-03-06 160028](https://user-images.githubusercontent.com/825994/223293160-5915ad2c-6158-4389-b4d0-b2b782d264d1.png)
 
-| [Demo of 32X Video Inflation with marked original frames](https://youtu.be/rOiALIN805w) | 
-|:--:| 
+| [Demo of 32X Video Inflation with marked original frames](https://youtu.be/rOiALIN805w) |
+|:--:|
 | Example - Video Inflation (YouTube) |
+
+**Video Inflation** - Use _Frame Interpolation_ to increase FPS for super-slow motion video
 
 ## Uses
 - Create a _super-slow-motion_ video

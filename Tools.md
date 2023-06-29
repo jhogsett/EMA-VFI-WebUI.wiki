@@ -9,13 +9,13 @@
 | **⚗️ [[GIF to PNG Sequence]]** | Convert a GIF to a PNG Sequence |
 | **⚗️ [[PNG Sequence to GIF]]** | Convert a PNG Sequence to a GIF |
 | **🧽 [[Clean PNG Files]]** | Remove unnecessary interfering data |
-| **🤏 [[Resize Frames]]** | Reduce Enlarge and Crop frames | 
+| **🤏 [[Resize Frames]]** | Reduce Enlarge and Crop frames |
 | **🔢 [[Resequence Files]]** | For Import into Video Editing Software |
-| **🖖 [[Split Merge Frames]]** | Manage large framesets to process in groups | 
+| **🖖 [[Split Merge Frames]]** | Manage large framesets to process in groups |
 | **🎞️ [[Change FPS]]** | Convert any FPS to any FPS |
 | **📈 [[Upscale Frames]]** | Use Real-ESRGAN to Upscale & Clean frames |
 | **📊 [[Video Details]]** | Show internal details for a media file |
 | **⚗️ [[Deduplicate Frames]]** | Detect and remove duplicate PNG frames |
-| **🌎 [[Resources]]** | Relevant Online Links |
+| **🌎 [[Resources]]** | Useful Online Links |
 | **⚙️ [[Options]]** | Restart _EMA-VFI WebUI_ |
 | **📜 [[Log Viewer]]** | View Details of Interpolation Operations |

@@ -1,5 +1,7 @@
 ![Screenshot 2023-03-06 160904](https://user-images.githubusercontent.com/825994/223293775-e7a87c50-84c2-461d-8ebb-d9ae4f0e967c.png)
 
+**Video Blender Frame Fixer** - Fix bad frames in place
+
 ## How To Use
 
 1. Set _Video Blender Project Path_ to a directory on this server containing the PNG frames files that need fixing

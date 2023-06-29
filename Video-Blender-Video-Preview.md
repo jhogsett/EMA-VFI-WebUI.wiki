@@ -1,5 +1,7 @@
 ![Screenshot 2023-03-06 161209](https://user-images.githubusercontent.com/825994/223293777-e3b177cc-0194-42a7-b75d-8342438ec43d.png)
 
+**Video Blender Video Preview** - Preview the current movie restoration
+
 ## How To Use
 
 1. Set _Path to PNG Sequence_ to a directory on this server containing the PNG frames files to preview

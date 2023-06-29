@@ -1,5 +1,7 @@
 ![Screenshot 2023-03-06 160505](https://user-images.githubusercontent.com/825994/223293774-7d209157-ff09-4d8b-8444-743784b5f4d9.png)
 
+**Video Blender Frame Chooser** - Step through a video, replacing bad frames
+
 ## Important
 The green buttons copy files!
 - Clicking copies a frame PNG file from the corresponding directory to the project path

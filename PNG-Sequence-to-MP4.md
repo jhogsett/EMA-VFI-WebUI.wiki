@@ -1,6 +1,8 @@
 
 ![Screenshot 2023-03-06 162521](https://user-images.githubusercontent.com/825994/223295087-c61404e4-f0d4-4fef-a866-aa6431406bba.png)
 
+**PNG Sequence to MP4** - Use FFmpeg to convert a video PNG sequence to MP4
+
 ## How It Works
 1. Set _PNG Files Path_ to a path on this server to the PNG files being converted
 1. Set _MP4 File_ to a path and filename on this server for the converted MP4 file
@@ -9,7 +11,7 @@
     - Examples:
         - For files named `image000.png` through `image999.png` the pattern should be `image%03d.png`
         - For files named `image00000.png` through `image99999.png` the pattern should be `image%05d.png`
-    - The special pattern "auto" can be used to detect the pattern if the files conform to the above format
+    - _Input Name Pattern_ can be left blank for automatic detection
 1. Set _Frame Rate_ to the required video FPS
 1. Set _Quality_ to the required video quality
     - The range is 17-28 (17 is near-lossless)

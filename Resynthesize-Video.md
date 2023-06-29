@@ -1,6 +1,8 @@
 
 ![Screenshot 2023-03-06 155335](https://user-images.githubusercontent.com/825994/223293232-0315e50a-87a3-4b83-9bb2-ee17f462acc8.png)
 
+**Resynthesize Video** - Use _Frame Interpolation_ to synthesize replacement frames for an entire movie
+
 ## Uses
 
 - Create a set of replacement frames for use in movie restoration
@@ -31,7 +33,7 @@
 ## Why this works
 - A video may have a single damaged frame between two clean ones
 - Examples: a bad splice, a video glitch, a double-exposed frame due to frame rate mismatch, etc.
-- EMA-VFI excels at detecting motion in all parts of a scene, and will very accurately create a new clean replacement frame
+- AI excels at detecting motion in all parts of a scene, and will very accurately create a new clean replacement frame
 
 ## Sometimes it doesn't work
 - Replacement frames cannot be resynthesized without two CLEAN adjacent original frames
