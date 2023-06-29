@@ -1,7 +1,6 @@
-
-![Screenshot 2023-03-06 155335](https://user-images.githubusercontent.com/825994/223293232-0315e50a-87a3-4b83-9bb2-ee17f462acc8.png)
-
 **Resynthesize Video** - Use _Frame Interpolation_ to synthesize replacement frames for an entire movie
+
+![resynthesize-video](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/fb38310a-cda3-4122-93ec-8f2c16dd3772)
 
 ## Uses
 
@@ -17,6 +16,10 @@
 1. _Frame Interpolation_ is done using frames adjacent to each frame to interpolate replacements
     - The first and last frame cannot be replaced
 1. When complete, the output path will contain a new set of frames
+
+## Progress can be checked in the console
+
+![resynthesize-video-bar](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/5c44b6dd-d85e-4e85-9d1f-e0b53c4a0c81)
 
 ## How To Use Replacement Frames
 1. Replacement frames can be used with _Video Blender_ to restore a movie
