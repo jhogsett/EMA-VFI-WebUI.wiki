@@ -2,7 +2,7 @@
 
 ![video-inflation](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/e6057776-069c-4568-bc8d-84df2fa04466)
 
-**_See:_** [[Sample -- Video Inflation]]
+**_See:_** [[Sample - Video Inflation]]
 
 ## Uses
 - Create a _super-slow-motion_ video
