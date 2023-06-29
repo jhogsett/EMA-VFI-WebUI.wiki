@@ -1,5 +1,5 @@
 
-![Screenshot 2023-03-06 155905](https://user-images.githubusercontent.com/825994/223293329-19137d76-f5a8-40dc-8187-478cb0f2e9ba.png)
+![frame-restoration](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/ac388834-0b47-4b50-a2eb-da65d2388baa)
 
 | <img src="https://user-images.githubusercontent.com/825994/219827833-c60c4615-22dc-4ce5-aba3-9580b67ee67a.gif" width="400"> | <img src="https://user-images.githubusercontent.com/825994/219827610-c758257f-51fc-4bc0-8470-0d8d4c353ad0.gif" width="400"> |
 |:--:|:--:|
@@ -30,6 +30,10 @@
     - Animated GIF
     - ZIP of restored frames
     - TXT report
+
+<!-- ## Progress can be tracked in the console -->
+
+<!-- ![frame-restoration-bar](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/e1acf135-8021-4682-b5a7-e5cc268cf6c1) -->
 
 ## Important
 
