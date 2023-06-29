@@ -1,5 +1,5 @@
 
-![Screenshot 2023-03-06 154321](https://user-images.githubusercontent.com/825994/223291544-8f75dcc2-a14e-4d46-8d44-c40c4c2abe4b.png)
+![frame-interpolation](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/2370458c-6414-421f-8aa2-33a0db84c2cf)
 
 | ![example](https://user-images.githubusercontent.com/825994/217553208-8b482d9a-4567-4af4-918d-a5938f709215.gif) |
 |:--:|
