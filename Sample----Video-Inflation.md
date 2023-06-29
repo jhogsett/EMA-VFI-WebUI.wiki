@@ -9,3 +9,7 @@ _Note: This demo was created with the predecessor application [VFIFormer-WebUI](
 ## What To See
 * Notice smooth slow-motion
 * Observe 97% interpolated frames (3% real content)
+
+## Related Video - VFIFormer vs. EMA-VFI
+
+https://www.youtube.com/shorts/En5VsJNVmnE (YouTube Short)
