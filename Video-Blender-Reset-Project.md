@@ -1,5 +1,7 @@
 **Video Blender New Project** - Reset a Video Blender project
 
+![video-blender-reset-project](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/39a605ae-b10e-4a80-92c2-1267320f44b4)
+
 ## How To Use
 
 1. Choose an existing project
@@ -8,6 +10,10 @@
 ## Note
 - This process uses the _New Project_ tab to selectively recreate parts of a _Video Blender_ project
 - **The default use case is:** wipe out any edits made to the _working frames_ set and restore them from _source frames_
+
+## Progress can be tracked in the console
+
+![video-blender-reset-project-bar](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/fcc401dc-21e6-4974-810b-34a65a95b137)
 
 ## Important
 - The `edits.csv` file is not deleted by _Reset Project_
