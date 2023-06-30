@@ -1,5 +1,7 @@
 **Video Blender New Project** - Automated setup of a new Video Blender project
 
+![video-blender-new-project](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/f5cf77c0-8e3b-4385-8475-4f36ab0dd0b3)
+
 ## How To Use
 
 1. Set _New Project Name_ to a unique name for the project
@@ -19,6 +21,10 @@
     - Also the _Clean PNG Files_ feature is used to simplify the PNG frame files
 1. Click _Create New Project_
 1. When done, return to the _Project Settings_ tab to open the new project
+
+## Progress can be tracked in the console
+
+![video-blender-new-project-bar](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/9fdded85-7e02-4484-8123-ae8adc13510f)
 
 ## Note
 - This process could be slow, perhaps many hours long!
