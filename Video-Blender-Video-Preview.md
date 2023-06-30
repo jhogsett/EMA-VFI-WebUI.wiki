@@ -1,6 +1,6 @@
-![Screenshot 2023-03-06 161209](https://user-images.githubusercontent.com/825994/223293777-e3b177cc-0194-42a7-b75d-8342438ec43d.png)
-
 **Video Blender Video Preview** - Preview the current movie restoration
+
+![video-blender-video-preview](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/d4934fcf-8337-41d1-9fc3-febf85a13525)
 
 ## How To Use
 
