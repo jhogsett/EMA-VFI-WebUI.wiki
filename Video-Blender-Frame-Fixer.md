@@ -1,6 +1,6 @@
-![Screenshot 2023-03-06 160904](https://user-images.githubusercontent.com/825994/223293775-e7a87c50-84c2-461d-8ebb-d9ae4f0e967c.png)
-
 **Video Blender Frame Fixer** - Fix bad frames in place
+
+![video-blender-frame-fixer](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/e8dbfdd1-a8ca-42f6-8d33-9a207ff96629)
 
 ## How To Use
 
@@ -16,6 +16,10 @@
 1. If the frames are acceptable, click _Apply Fixed Frames_
     - The replacement frames are copied over the project frames
     - The _Frame Chooser_ tab is displayed
+
+## Progress can be tracked in the console
+
+![video-blender-frame-fixer-bar](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/2f7acc7d-d706-44f7-8476-1a0b7ed90cd2)
 
 ## Important
 
