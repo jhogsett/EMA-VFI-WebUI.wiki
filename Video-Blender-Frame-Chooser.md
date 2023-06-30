@@ -1,6 +1,6 @@
-![Screenshot 2023-03-06 160505](https://user-images.githubusercontent.com/825994/223293774-7d209157-ff09-4d8b-8444-743784b5f4d9.png)
-
 **Video Blender Frame Chooser** - Step through a video, replacing bad frames
+
+![video-blender-frame-chooser](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/a5a92242-bfcc-4b54-834f-7f3cf93a0359)
 
 ## Important
 The green buttons copy files!
