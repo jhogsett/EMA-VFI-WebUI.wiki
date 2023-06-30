@@ -1,6 +1,6 @@
-![Screenshot 2023-03-06 160206](https://user-images.githubusercontent.com/825994/223293772-8baf1e9d-bcf7-47e4-9270-37cc0b9bfbb8.png)
-
 **Video Blender** - Easy-to-use Movie Restoration Interface
+
+![video-blender-project-settings](https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/b08e5fd5-4803-4681-8492-9a2170d00834)
 
 ## Uses
 - Restore a movie, replacing damaged frames with resynthesized replacements
