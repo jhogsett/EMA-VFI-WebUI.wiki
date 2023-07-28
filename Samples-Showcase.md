@@ -1,4 +1,10 @@
 
+27 July 2027 - [[Sample - Video Remixer Project]]
+
+480i 29.97 FPS Camcorder Footage Automatically Enhanced to 960p 54.94 FPS
+
+<a href="https://github.com/jhogsett/EMA-VFI-WebUI/wiki/Sample---Video-Remixer-Project"><img src="https://github.com/jhogsett/EMA-VFI-WebUI/assets/825994/506df972-eaf8-4d66-a354-04481b4d7458" width="450"></a>
+
 22 June 2023 - [[Sample - Upscaled Broadcast Content]] 
 
 Over-the-air content upscaled from 480i to 960p
