@@ -133,40 +133,37 @@ Build cuda_12.0.r12.0/compiler.31968024_0
 ### Set Up EMA-VFI WebUI
 
 - clone the EMA-VFI WebUI application
+```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI>git clone https://github.com/jhogsett/EMA-VFI-WebUI.git
-
-change into the newly cloned directory
+```
+- change into the newly cloned directory
+```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI>cd EMA-VFI-WebUI
-
-install the dependencies
+```
+- install the dependencies
+```
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>pip install -r requirements.txt
-
-update gradio
+```
+update gradio (a dependency from the recommended version breaks browser access)
+```
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>pip install gradio==3.36.1
+```
 
+### Merge EMA-VFI and Real-ESRGAN components into WebUI Application
 
+- Copy the following directories and files from: `C:\conda\EMA-VFI-WebUI\EMA-VFI` to: `C:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI`
+   - directories: benchmark, ckpt, model
+   - files: config.py, dataset.py, Trainer.py
+- Copy the following directories and files from: `C:\conda\EMA-VFI-WebUI\Real-ESRGAN` to: `C:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI`
+   - directory: realesrgan
 
-Copy the following directories and files
-  from: C:\conda\EMA-VFI-WebUI\EMA-VFI
-  to: C:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
+### Start EMA-VFI WebUI Application
 
-  directories: benchmark, ckpt, model
-  files: config.py, dataset.py, Trainer.py
-
-
-
-
-Copy the following directories and files
-  from: C:\conda\EMA-VFI-WebUI\Real-ESRGAN
-  to: C:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
-
-  directory: realesrgan
-
-
-
-change to the application repo directory
+- change to the application repo directory
+```
 cd C:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
-
-start the application
+```
+- start the application
+```
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>webui.bat
-
+```
