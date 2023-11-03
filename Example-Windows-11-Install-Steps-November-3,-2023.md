@@ -171,7 +171,7 @@ cd C:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
 ```
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>webui.bat
 ```
-   - NOTE! Ignore the Gradio start-up warnings (for now, this will be remedied soon)
+- Ignore the Gradio start-up warnings in the console for now, this will be remedied soon
 
 ### Testing an Interpolation
 - test files are location in `c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI\images`
