@@ -144,7 +144,7 @@ Build cuda_12.0.r12.0/compiler.31968024_0
 ```
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>pip install -r requirements.txt
 ```
-update gradio (a dependency from the recommended version breaks browser access)
+- update gradio (a dependency from the recommended version breaks browser access)
 ```
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>pip install gradio==3.36.1
 ```
@@ -157,6 +157,10 @@ update gradio (a dependency from the recommended version breaks browser access)
 - Copy the following directories and files from: `C:\conda\EMA-VFI-WebUI\Real-ESRGAN` to: `C:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI`
    - directory: realesrgan
 
+### Install FFmpeg 
+- see https://ffmpeg.org/download.html#build-windows
+- I use the Windows builds at https://www.gyan.dev/ffmpeg/builds/
+
 ### Start EMA-VFI WebUI Application
 
 - change to the application repo directory
@@ -167,3 +171,12 @@ cd C:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
 ```
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>webui.bat
 ```
+   - NOTE! Ignore the Gradio start-up warnings (for now, this will be remedied soon)
+
+### Testing an Interpolation
+- test files are location in `c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI\images`
+- on the Interplolate Frames/Interpolate Frames tab
+    - drag `image0.png` from the images directory to the "before image" panel
+    - drag `image2.png` to the "after image" panel
+- click _Interpolate_
+- after a short delay, the _Animated Preview_ panel should show a 3-frame animated GIF
