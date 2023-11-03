@@ -95,10 +95,11 @@ Build cuda_12.0.r12.0/compiler.31968024_0
 ```
 
 ### Check the EMA-VFI Engine installation by running an inference:
+
+- Run the basic (non-time-based) demo:
 ```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>python demo_2x.py
 ```
-
 - If it worked, there will be a new file out_2x.gif in this directory: 
    - `C:\conda\EMA-VFI-WebUI\EMA-VFI\example`
 - Open it to confirm it created an animated gif of a toy train
@@ -106,41 +107,32 @@ Build cuda_12.0.r12.0/compiler.31968024_0
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI\example>start out_2x.gif
 ```
 
+### Install Real-ESRGAN
 
-
-
-
-Install Real-ESRGAN
-
-Go back to the appication root directory
+- Go back to the appication root directory
+```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI\example>cd c:\conda\EMA-VFI-WebUI
-
-Clone the repo
-
+```
+- Clone the repo
+```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI>git clone https://github.com/xinntao/Real-ESRGAN.git
-
-change into the newly cloned directory
+```
+- change into the newly cloned directory
+```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI>cd EMA-VFI
-
-install the dependencies
-
+```
+- install the dependencies
+```
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\Real-ESRGAN>pip install basicsr
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\Real-ESRGAN>pip install facexlib
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\Real-ESRGAN>pip install gfpgan
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\Real-ESRGAN>pip install -r requirements.txt
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\Real-ESRGAN>python setup.py develop
+```
 
+### Set Up EMA-VFI WebUI
 
-
-
-(EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\Real-ESRGAN>pip install -r requirements.txt
-
-
-
-
-
-
-clone the EMA-VFI WebUI application
+- clone the EMA-VFI WebUI application
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI>git clone https://github.com/jhogsett/EMA-VFI-WebUI.git
 
 change into the newly cloned directory
