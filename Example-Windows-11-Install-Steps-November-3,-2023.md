@@ -109,7 +109,7 @@ Build cuda_12.0.r12.0/compiler.31968024_0
 
 ### Install Real-ESRGAN
 
-- Go back to the appication root directory
+- Go back to the application root directory
 ```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI\example>cd c:\conda\EMA-VFI-WebUI
 ```
@@ -129,6 +129,7 @@ Build cuda_12.0.r12.0/compiler.31968024_0
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\Real-ESRGAN>pip install -r requirements.txt
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\Real-ESRGAN>python setup.py develop
 ```
+- NOTE: Real-ESRGAN will download the 4x+ model on first use
 
 ### Set Up EMA-VFI WebUI
 
