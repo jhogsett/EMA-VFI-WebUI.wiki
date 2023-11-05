@@ -164,20 +164,41 @@ Build cuda_12.0.r12.0/compiler.31968024_0
 
 ### Start EMA-VFI WebUI Application
 
-- change to the application repo directory
+1. change to the application repo directory
 ```
 cd C:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
 ```
-- start the application
+2. start the application
 ```
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>webui.bat
 ```
-- Ignore the Gradio start-up warnings in the console for now, this will be remedied soon
+- Ignore any _Gradio_ start-up warnings in the console
 
 ### Testing an Interpolation
-- test files are location in `c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI\images`
-- on the Interplolate Frames/Interpolate Frames tab
+1. test files are location in `c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI\images`
+2. on the Interplolate Frames/Interpolate Frames tab
     - drag `image0.png` from the images directory to the "before image" panel
     - drag `image2.png` to the "after image" panel
-- click _Interpolate_
-- after a short delay, the _Animated Preview_ panel should show a 3-frame animated GIF
+3. click _Interpolate_
+4. after a short delay, the _Animated Preview_ panel should show a 3-frame animated GIF
+
+----
+
+### Running EMA-VFI WebUI the next time
+
+1. open an anaconda console window (via Windows start menu) 
+   - Anaconda3 -> Anaconda Prompt (anaconda3) 
+2. activate the environment created before
+   - see https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#activating-an-environment
+```
+(base) C:\conda\EMA-VFI-WebUI>conda activate EMA-VFI-WebUI
+```
+3. change to the application repo directory
+```
+cd C:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
+```
+4. start the application
+```
+(EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>webui.bat
+```
+
