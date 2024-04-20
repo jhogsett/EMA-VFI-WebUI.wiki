@@ -133,6 +133,9 @@ Build cuda_12.0.r12.0/compiler.31968024_0
 
 ### Set Up EMA-VFI WebUI
 
+- Go back to the application root directory
+(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI\example>cd c:\conda\EMA-VFI-WebUI
+
 - clone the EMA-VFI WebUI application
 ```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI>git clone https://github.com/jhogsett/EMA-VFI-WebUI.git
