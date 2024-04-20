@@ -119,7 +119,7 @@ Build cuda_12.0.r12.0/compiler.31968024_0
 ```
 - change into the newly cloned directory
 ```
-(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI>cd EMA-VFI
+(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI>cd Real-ESRGAN
 ```
 - install the dependencies
 ```
