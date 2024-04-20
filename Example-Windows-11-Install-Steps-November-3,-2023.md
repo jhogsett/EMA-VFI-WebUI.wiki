@@ -50,42 +50,42 @@
 ### Install NVIDIA Cuda if necessary
 
 - Determine if cuda is installed and find cuda version:
-    - version 11.7 or later is recommended
+    - version 12.4 or later is recommended
 ```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>nvcc --version
 nvcc: NVIDIA (R) Cuda compiler driver
-Copyright (c) 2005-2022 NVIDIA Corporation
-Built on Mon_Oct_24_19:40:05_Pacific_Daylight_Time_2022
-Cuda compilation tools, release 12.0, V12.0.76
-Build cuda_12.0.r12.0/compiler.31968024_0
+Copyright (c) 2005-2024 NVIDIA Corporation
+Built on Thu_Mar_28_02:30:10_Pacific_Daylight_Time_2024
+Cuda compilation tools, release 12.4, V12.4.131
+Build cuda_12.4.r12.4/compiler.34097967_0
 ```
-- If not installed, or version is < 11.7
-    - Go to https://developer.nvidia.com/cuda-11-7-0-download-archive?target_os=Windows&target_arch=x86_64&target_version=11&target_type=exe_local
+- If not installed, or version is < 12.4
+    - Go to https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=11&target_type=exe_local
     - Double-check the particular installer you need, for instance your Windows version may differ
 
 ### Install EMA-VFI depenencies (updated somewhat from their recommended versions)
 
-- Install Torch 1.13.1
+- Install Torch 2.2.0
 ```
-(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>conda install pytorch==1.13.1 torchvision==0.14.1 torchaudio==0.13.1 pytorch-cuda=11.7 -c pytorch -c nvidia
+(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>conda install pytorch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 pytorch-cuda=12.1 -c pytorch -c nvidia
 ```
-- Install skimage 0.19.3
+- Install scikit-image (latest 0.22.0)
 ```
-(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>conda install scikit-image==0.19.3
+(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>conda install scikit-image
 ```
-- Install numpy 1.23.5
+- Install numpy (latest 1.26.4)
 ```
-(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>conda install numpy==1.23.5
+(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>conda install numpy
 ```
-- Install opencv-python 4.7.0.68
+- Install opencv-python (latest 4.9.0.80)
 ```
-(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>pip install opencv-python==4.7.0.68
+(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>pip install opencv-python
 ```
-- Install timm 0.6.12
+- Install timm (latest 0.9.16)
 ```
-(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>pip install timm==0.6.12
+(EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>pip install timm
 ```
-- Install tqdm (latest)
+- Install tqdm (latest 4.66.2)
 ```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI>conda install tqdm
 ```
@@ -129,13 +129,31 @@ Build cuda_12.0.r12.0/compiler.31968024_0
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\Real-ESRGAN>pip install -r requirements.txt
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\Real-ESRGAN>python setup.py develop
 ```
+
+_**IMPORTANT**_ You may need to _patch_ **basicsr** due to a changed dependent module name
+
+If you see this error when running the application:
+```
+ModuleNotFoundError: No module named 'torchvision.transforms.functional_tensor'
+```
+
+Do the following:
+
+1. Edit the file `degradations.py`, located for example in `C:\Users\USER\.conda\envs\avr\lib\site-packages\basicsr\data\degradations.py`
+2. Change the line
+    `from torchvision.transforms.functional_tensor import rgb_to_grayscale`
+to
+    `from torchvision.transforms.functional import rgb_to_grayscale`
+(See: https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues/13985)
+
 - NOTE: Real-ESRGAN will download the 4x+ model on first use
 
 ### Set Up EMA-VFI WebUI
 
 - Go back to the application root directory
+```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI\EMA-VFI\example>cd c:\conda\EMA-VFI-WebUI
-
+```
 - clone the EMA-VFI WebUI application
 ```
 (EMA-VFI-WebUI) C:\conda\EMA-VFI-WebUI>git clone https://github.com/jhogsett/EMA-VFI-WebUI.git
@@ -147,10 +165,6 @@ Build cuda_12.0.r12.0/compiler.31968024_0
 - install the dependencies
 ```
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>pip install -r requirements.txt
-```
-- update gradio (a dependency from the recommended version breaks browser access)
-```
-(EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>pip install gradio==3.36.1
 ```
 
 ### Merge EMA-VFI and Real-ESRGAN components into WebUI Application
@@ -175,7 +189,6 @@ cd C:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
 ```
 (EMA-VFI-WebUI) c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>webui.bat
 ```
-- Ignore any _Gradio_ start-up warnings in the console
 
 ### Testing an Interpolation
 1. test files are location in `c:\conda\EMA-VFI-WebUI\EMA-VFI-WebUI\images`
