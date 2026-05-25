@@ -186,7 +186,7 @@ _**NOTE: Real-ESRGAN will download the required 4x+ model on first use**_
 * Start the application  
 
 ```
-(EMA-VFI-WebUI) C:\\Users\\YOURUSERNAME\\conda\\EMA-VFI-WebUI\\EMA-VFI-WebUI>webui.bat
+(EMA-VFI-WebUI) C:\\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>webui.bat
 ```
 
 ### Testing an Interpolation
@@ -212,11 +212,11 @@ _**NOTE: Real-ESRGAN will download the required 4x+ model on first use**_
 * Change to the application repo directory 
 
 ```
-(base) C:\Users\YOURUSERNAME\conda>cd C:\\Users\\YOURUSERNAME\\conda\\EMA-VFI-WebUI\\EMA-VFI-WebUI
+(base) C:\Users\YOURUSERNAME\conda>cd C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
 ```
 
 * Start the application  
 
 ```
-(EMA-VFI-WebUI) C:\\Users\\YOURUSERNAME\\conda\\EMA-VFI-WebUI\\EMA-VFI-WebUI>webui.bat
+(EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>webui.bat
 ```
