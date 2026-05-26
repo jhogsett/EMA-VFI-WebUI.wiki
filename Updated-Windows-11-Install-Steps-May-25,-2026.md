@@ -80,13 +80,13 @@
 C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>git clone https://github.com/MCG-NJU/EMA-VFI.git
 ```
 
-* Change into the newly cloned directory 
+* Change into the newly cloned folder
 
 ```
 (EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>cd EMA-VFI
 ```
 
-* Create a directory for the model checkpoints 
+* Create a folder for the model checkpoints 
 
 ```
 (EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI>md ckpt
@@ -106,7 +106,7 @@ C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>git clone https://github.com/MCG-NJU/E
 (EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI>python demo\_2x.py
 ```
 
-* If it worked, there will be a new file **out_2x.gif** in this directory:
+* If it worked, there will be a new file **out_2x.gif** in this folder:
   * C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI\example
 
 * Open it to confirm it created an animated gif of a toy train 
@@ -117,7 +117,7 @@ C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>git clone https://github.com/MCG-NJU/E
 
 ### Install Real-ESRGAN
 
-* Go back to the application root directory 
+* Go back to the application root folder 
 
 ```
 (EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI>cd ..
@@ -129,7 +129,7 @@ C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>git clone https://github.com/MCG-NJU/E
 (EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>git clone https://github.com/xinntao/Real-ESRGAN.git
 ```
 
-* Change into the newly cloned directory 
+* Change into the newly cloned folder 
 
 ```
 (EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>cd Real-ESRGAN
@@ -143,7 +143,7 @@ C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>git clone https://github.com/MCG-NJU/E
 
 ***IMPORTANT*** You will need to *patch* **basicsr** due to a changed dependent module name
 
-If not, you see this error when running the application:
+If not, you'll see this error when running the application:
 
 ```
 ModuleNotFoundError: No module named 'torchvision.transforms.functional\_tensor'
@@ -154,11 +154,11 @@ ModuleNotFoundError: No module named 'torchvision.transforms.functional\_tensor'
 * Edit the file `degradations.py`, located for example in C:\Users\YOURUSERNAME\anaconda3\envs\EMA-VFI-WebUI\Lib\site-packages\basicsr\data
 2. Change the line
 
-   ```from torchvision.transforms.functional\_tensor import rgb\_to\_grayscale```
+   ```from torchvision.transforms.functional_tensor import rgb_to_grayscale```
 
    **to**
 
-   ```from torchvision.transforms.functional import rgb\_to\_grayscale```
+   ```from torchvision.transforms.functional import rgb_to_grayscale```
 
 (See: https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues/13985)
 
@@ -166,18 +166,18 @@ _**NOTE: Real-ESRGAN will download the required 4x+ model on first use**_
 
 ### Merge EMA-VFI and Real-ESRGAN components into WebUI Application
 
-* Copy the following folders and files from: **C:\Users\YOURUSERNAME\conda\EMA-VFI** to: **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI**
+* Copy the following folders and files from: **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI** to: **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI**
 
   * folders: **benchmark, ckpt, model**
   * files: **config.py, dataset.py, Trainer.py**
 
-* Copy the following directories and files from: **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\Real-ESRGAN** to: **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI**
+* Copy the following folders and files from: **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\Real-ESRGAN** to: **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI**
 
   * folder: **realesrgan**
 
 ### Start EMA-VFI WebUI Application
 
-* Change to the application repo directory
+* Change to the application repo folder
 
 ```
 (EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\Real-ESRGAN>cd C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
@@ -186,14 +186,14 @@ _**NOTE: Real-ESRGAN will download the required 4x+ model on first use**_
 * Start the application  
 
 ```
-(EMA-VFI-WebUI) C:\\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>webui.bat
+(EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>webui.bat
 ```
 
 ### Testing an Interpolation
 
-* Test files are location in C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>\images
-* On the Interplolate Frames/Interpolate Frames tab
-  * Drag `image0.png` from the images directory to the "before image" panel
+* Test files are location in **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI\images**
+* On the Interplolate Frames/Interpolate Frames tab:
+  * Drag `image0.png` from the images folder to the "before image" panel
   * Drag `image2.png` to the "after image" panel
 * Click *Interpolate*
 * After a short delay, the *Animated Preview* panel should show a 3-frame animated GIF
@@ -209,7 +209,7 @@ _**NOTE: Real-ESRGAN will download the required 4x+ model on first use**_
 (base) C:\Users\YOURUSERNAME\conda>conda activate EMA-VFI-WebUI
 ```
 
-* Change to the application repo directory 
+* Change to the application repo folder 
 
 ```
 (base) C:\Users\YOURUSERNAME\conda>cd C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
