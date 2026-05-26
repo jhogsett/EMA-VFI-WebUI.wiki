@@ -8,7 +8,7 @@
 
 * Install Microsoft Visual Studio (required by NVIDIA Cuda)
   * https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community\&channel=Stable\&version=VS18\&source=VSLandingPage\&cid=2500\&passive=false
-  * _**NOTE: Be sure to install the Desktop Development C++ components and older versions of the MSVC compilers**_
+  * _**NOTE: Be sure to install the Desktop Development C++ components and older versions of the MSVC compilers (just in case)**_
 
 * Install NVIDIA Cuda 12.4 (required by AI components to use your NVIDIA GPU)
   * https://developer.nvidia.com/cuda-12-4-0-download-archive
@@ -35,6 +35,11 @@
 (base) C:\>md C:\Users\YOURUSERNAME\conda
 (base) C:\>cd C:\Users\YOURUSERNAME\conda
 (base) C:\Users\YOURUSERNAME\conda>md EMA-VFI-WebUI
+```
+
+* Change into the new folder
+
+```
 (base) C:\Users\YOURUSERNAME\conda>cd EMA-VFI-WebUI
 ```
 
@@ -96,14 +101,14 @@ C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>git clone https://github.com/MCG-NJU/E
   * Go to Google Drive at https://drive.google.com/drive/folders/16jUa3HkQ85Z5lb5gce1yoaWkP-rdCd0o?usp=sharing
   * Download these files and place into the **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI\ckpt** folder
       * ours.pkl (251.5MB)
-      * ours\_t.pkl (251.5MB)
+      * ours_t.pkl (251.5MB)
 
 ### Check the EMA-VFI Engine installation by running an inference:
 
 * Run the basic (non-time-based) demo 
 
 ```
-(EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI>python demo\_2x.py
+(EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI>python demo_2x.py
 ```
 
 * If it worked, there will be a new file **out_2x.gif** in this folder:
@@ -146,13 +151,14 @@ C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>git clone https://github.com/MCG-NJU/E
 If not, you'll see this error when running the application:
 
 ```
-ModuleNotFoundError: No module named 'torchvision.transforms.functional\_tensor'
+ModuleNotFoundError: No module named 'torchvision.transforms.functional_tensor'
 ```
 
 **Do the following:**
 
-* Edit the file `degradations.py`, located for example in C:\Users\YOURUSERNAME\anaconda3\envs\EMA-VFI-WebUI\Lib\site-packages\basicsr\data
-2. Change the line
+* Edit the file `degradations.py`, located for example in **C:\Users\YOURUSERNAME\anaconda3\envs\EMA-VFI-WebUI\Lib\site-packages\basicsr\data**
+
+Change the line
 
    ```from torchvision.transforms.functional_tensor import rgb_to_grayscale```
 
@@ -191,12 +197,14 @@ _**NOTE: Real-ESRGAN will download the required 4x+ model on first use**_
 
 ### Testing an Interpolation
 
-* Test files are location in **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI\images**
-* On the Interplolate Frames/Interpolate Frames tab:
+* Test files are located in **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI\images**
+* On the Interplolate Frames/Frame Interpolation tab:
   * Drag `image0.png` from the images folder to the "before image" panel
   * Drag `image2.png` to the "after image" panel
 * Click *Interpolate*
 * After a short delay, the *Animated Preview* panel should show a 3-frame animated GIF
+
+_**NOTE: Progress can be monitored in the Anaconda3 console window.**_
 
 ### Running EMA-VFI WebUI the next time
 
@@ -212,7 +220,7 @@ _**NOTE: Real-ESRGAN will download the required 4x+ model on first use**_
 * Change to the application repo folder 
 
 ```
-(base) C:\Users\YOURUSERNAME\conda>cd C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
+(EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda>cd C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
 ```
 
 * Start the application  
