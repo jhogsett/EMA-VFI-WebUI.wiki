@@ -17,11 +17,11 @@
 * Install FFmpeg (needed to do video processing)
   * See https://ffmpeg.org/download.html#build-windows. 
     * _I use the Windows builds at https://www.gyan.dev/ffmpeg/builds/_
-  * Add the ffmpeg binary path to your Windows PATH environment variable
+  * Add the FFmpeg binary path to your Windows PATH environment variable
     * Press the Windows + S keys and search for "edit the system environment variables"
     * Choose the "control panel" result
     * Click the "Environment Variables" button
-    * Add the full path to ffmpeg.exe to the Path variables for user variables and system variables
+    * Add the full path of ffmpeg.exe (path name only) to the Path variables for user variables and system variables
 
 ### Set Up Anaconda Environment
 
@@ -235,3 +235,6 @@ _**NOTE: Progress can be monitored in the Anaconda3 console window.**_
   * Files ffmpeg.exe and ffprobe.exe
   * Folder C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
   * Folder used for original and modified content such as C:\Users\YOURUSERNAME\Documents
+* Unblock FFmpeg
+  * Right click on ffmpeg.exe and ffprobe.exe and check the box labeld "Unblock"
+
