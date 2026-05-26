@@ -21,7 +21,7 @@
     * Press the Windows + S keys and search for "edit the system environment variables"
     * Choose the "control panel" result
     * Click the "Environment Variables" button
-    * Add the full path to ffmpeg.exe to the Path variables for user variables and the system variables
+    * Add the full path to ffmpeg.exe to the Path variables for user variables and system variables
 
 ### Set Up Anaconda Environment
 
@@ -82,7 +82,7 @@
 * Clone the EMA-VFI git repo (EMA-VFI-WebUI) 
 
 ```
-C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>git clone https://github.com/MCG-NJU/EMA-VFI.git
+(EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI>git clone https://github.com/MCG-NJU/EMA-VFI.git
 ```
 
 * Change into the newly cloned folder
@@ -177,7 +177,7 @@ _**NOTE: Real-ESRGAN will download the required 4x+ model on first use**_
   * folders: **benchmark, ckpt, model**
   * files: **config.py, dataset.py, Trainer.py**
 
-* Copy the following folders and files from: **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\Real-ESRGAN** to: **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI**
+* Copy the following folder from: **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\Real-ESRGAN** to: **C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI**
 
   * folder: **realesrgan**
 
@@ -228,3 +228,10 @@ _**NOTE: Progress can be monitored in the Anaconda3 console window.**_
 ```
 (EMA-VFI-WebUI) C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI>webui.bat
 ```
+
+### Speeding Up On Windows (Avoiding Windows Antimalware Service slow-down)
+
+* Add the following to the **Exclusions** section in Windows Security Virus and Threat Protection Settings
+  * Files ffmpeg.exe and ffprobe.exe
+  * Folder C:\Users\YOURUSERNAME\conda\EMA-VFI-WebUI\EMA-VFI-WebUI
+  * Folder used for original and modified content such as C:\Users\YOURUSERNAME\Documents
